@@ -1,0 +1,60 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Build outputs
+**/bin/
+**/obj/
+**/.next/
+**/out/
+**/build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*.user
+*.suo
+
+# Environment files
+.env
+.env.local
+.env.*.local
+appsettings.Development.json
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Test coverage
+coverage/
+.nyc_output/
+TestResults/
+
+# Package manager locks (optional - you may want to keep these)
+# package-lock.json
+# packages.lock.json
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# NuGet
+*.nupkg
+.nuget/
+
+# Frontend specific
+.turbo/
+.vercel/
+
+# Database
+*.mdf
+*.ldf
